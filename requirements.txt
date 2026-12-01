@@ -1,11 +1,4 @@
-# each of those four tools required are bellow, they are the needed toolkits before building a project:
-### Why Put Them in `requirements.txt`?
-# think of `requirements.txt` as a **shopping list for your code**.
-# when you run your app somewhere else—like on a cloud server or another computer—it reads `requirements.txt` and automatically installs those exact four tools so your code doesn't crash with "missing module" errors.
-
-
-* **`streamlit`** — **Your app builder.** It turns regular Python scripts into a clean interactive webpage with buttons, sliders, and charts without needing to learn web design languages like HTML or CSS.
-* **`pandas`** — **Your digital spreadsheet.** It loads tables (like CSV or Excel files) into Python so you can filter rows, pick columns, and organize data easily.
-* **`numpy`** — **Your math & number engine.** It handles fast calculations, averages, arrays, and number crunching behind the scenes.
-* **`plotly`** — **Your chart maker.** It turns your numbers into interactive graphs (like bar charts or scatter plots) where you can hover over points to see details.
-
+streamlit
+pandas
+numpy
+plotly
