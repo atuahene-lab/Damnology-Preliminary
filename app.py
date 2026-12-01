@@ -182,7 +182,7 @@ df["historic_lcoe_usd_per_mwh"] = pd.to_numeric(
 # =============================================================================
 
 st.title(
-    "Power, Land & Capital: Comparative Hydropower, Gas & Solar Investment Dashboard"
+    "Power, Water, Land , Capital & Time: Comparative Hydropower, Gas & Solar Investment Dashboard"
 )
 
 st.markdown(
