@@ -61,7 +61,7 @@ REQUIRED_COLUMNS = [
     "dam_name",
     "country",
     "region",
-    "construction_start_year",  
+    "construction_start_year",
     "commissioning_year",
     "installed_capacity_mw",
     "annual_generation_gwh",
@@ -77,8 +77,6 @@ REQUIRED_COLUMNS = [
 def load_csv(file_path):
     return pd.read_csv(file_path)
 
-# Read the CSV and check that all required columns are present.
-try:
 # Read the CSV and check that all required columns are present.
 try:
     df = pd.read_csv(DATA_FILE)
@@ -736,7 +734,7 @@ with tab1:
 
             bubble_fig = px.scatter(
                 bubble_df,
-                x=""construction_start_year",
+                x="construction_start_year",
                 y="capex_usd_per_mw",
                 size="bubble_size",
                 color="region",
