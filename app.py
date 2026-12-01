@@ -73,6 +73,12 @@ REQUIRED_COLUMNS = [
     "historic_lcoe_usd_per_mwh"
 ]
 
+@st.cache_data(ttl=300)  # Re-reads the CSV every 5 minutes (300 seconds)
+def load_csv(file_path):
+    return pd.read_csv(file_path)
+
+# Read the CSV and check that all required columns are present.
+try:
 # Read the CSV and check that all required columns are present.
 try:
     df = pd.read_csv(DATA_FILE)
