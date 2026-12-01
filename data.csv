@@ -1,17 +1,3 @@
-# The data.csv file you are created in Damnology-Preliminary compares 11 major hydropower dams across the globe 
-# (spanning 1936 to 2022),
-# tracking each project's generation output, land inundation footprint, capital cost, build time, and historical electricity cost.
-# What's Inside the Dataset
-# 11 Dams Covered: Three Gorges, Grand Ethiopian Renaissance Dam (GERD), Akosombo, Hoover, High Aswan, Itaipu, Sobradinho, Grande Dixence, Tarbela, Cirata, and Sirindhorn.
-# Location & Timeline (dam_name, country, region, commissioning_year): Maps each dam's geographic region and year commissioned from Hoover (1936) to GERD (2022).
-# Power Output (installed_capacity_mw, annual_generation_gwh): Compares nameplate capacity in megawatts and annual electricity production
-# in gigawatt-hours—ranging from large-scale plants like Itaipu (94,000 GWh) and Three Gorges (88,200 GWh) down to smaller facilities like Sirindhorn (52 GWh).
-# Land & Reservoir Footprint (reservoir_surface_area_km2, net_inundated_land_km2, reservoir_volume_million_m3):
-# Captures reservoir size, volume, and net inundated land—highlighting stark differences like Akosombo's large inundated area (7,651.8 km²) versus Grande Dixence (3.636 km²).
-# Economics & Schedule (inflation_adjusted_capex_usd_millions, construction_duration_months, historic_lcoe_usd_per_mwh):
-# Tracks inflation-adjusted capital expenditure, construction duration in months, and historical levelized cost of electricity (LCOE in USD/MWh).
-
-
 dam_name,country,region,commissioning_year,installed_capacity_mw,annual_generation_gwh,reservoir_surface_area_km2,net_inundated_land_km2,reservoir_volume_million_m3,inflation_adjusted_capex_usd_millions,construction_duration_months,historic_lcoe_usd_per_mwh
 Three Gorges,China,East Asia,2003,22500,88200,1084,975.6,39300,37100,108,38.37
 Grand Ethiopian Renaissance Dam (GERD),Ethiopia,East Africa,2022,5150,15759,1874,1686.6,74000,5000,132,28.95
