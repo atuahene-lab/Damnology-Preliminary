@@ -61,6 +61,7 @@ REQUIRED_COLUMNS = [
     "dam_name",
     "country",
     "region",
+    "construction_start_year",  
     "commissioning_year",
     "installed_capacity_mw",
     "annual_generation_gwh",
@@ -102,6 +103,7 @@ except Exception as error:
 # Convert numerical fields to numeric values.
 # Invalid entries are converted to NaN so they can be identified.
 NUMERIC_COLUMNS = [
+    "construction_start_year"
     "commissioning_year",
     "installed_capacity_mw",
     "annual_generation_gwh",
@@ -710,6 +712,7 @@ with tab1:
 
         bubble_df = filtered_df.dropna(
             subset=[
+                "construction_start_year",
                 "commissioning_year",
                 "capex_usd_per_mw",
                 "net_inundation_km2_per_mw",
@@ -727,26 +730,29 @@ with tab1:
 
             bubble_fig = px.scatter(
                 bubble_df,
-                x="commissioning_year",
+                x=""construction_start_year",
                 y="capex_usd_per_mw",
                 size="bubble_size",
                 color="region",
                 hover_name="dam_name",
                 hover_data={
                     "country": True,
+                    "construction_start_year": True,
+                    "commissioning_year": True,
                     "installed_capacity_mw": ":,.0f",
                     "annual_generation_gwh": ":,.0f",
                     "net_inundation_km2_per_mw": ":.4f",
                     "capex_usd_per_mw": ":,.0f",
                     "bubble_size": False
                 },
-                size_max=55,
+               size_max=55,
                 labels={
+                    "construction_start_year": "Construction Start Year",  # <-- UPDATED
                     "commissioning_year": "Commissioning Year",
                     "capex_usd_per_mw": "CAPEX per MW ($/MW)",
                     "region": "Geographical Region"
                 },
-                title="Capital Intensity, Construction Era and Land Inundation"
+                title="Capital Intensity, Construction Start Era and Land Inundation"
             )
 
             bubble_fig.update_layout(
@@ -754,7 +760,7 @@ with tab1:
                 template="plotly_white",
                 legend_title="Region",
                 xaxis=dict(
-                    title="Commissioning Year",
+                    title="Construction Start Year",  
                     dtick=10
                 ),
                 yaxis=dict(
@@ -801,6 +807,7 @@ with tab1:
             "dam_name",
             "country",
             "region",
+            "construction_start_year",
             "commissioning_year",
             "installed_capacity_mw",
             "annual_generation_gwh",
@@ -829,6 +836,7 @@ with tab1:
         # Display a formatted table without changing the underlying data.
         formatted_table = table_df.style.format(
             {
+                "construction_start_year": "{:.0f}", 
                 "commissioning_year": "{:.0f}",
                 "installed_capacity_mw": "{:,.1f}",
                 "annual_generation_gwh": "{:,.1f}",
