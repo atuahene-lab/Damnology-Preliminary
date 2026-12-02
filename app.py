@@ -177,7 +177,7 @@ st.title(
     "Power, Water, Land, Capital & Time: A Comparative Hydropower, Gas & Solar Investment Dashboard"
 )
 
-st.caption("**Author:** Sampson Atuahene")
+st.markdown("**Author:** Sampson Atuahene") #st.caption("**Author:** Sampson Atuahene")
 
 st.markdown("""
     ### Executive Overview
