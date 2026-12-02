@@ -176,9 +176,10 @@ df["historic_lcoe_usd_per_mwh"] = pd.to_numeric(
 st.title(
     "Power, Water, Land, Capital & Time: Comparative Hydropower, Gas & Solar Investment Dashboard"
 )
+st.caption("**Author:** Sampson Atuahene")
 
-st.markdown(
-    """
+st.markdown("""
+    **Author:** Sampson Atuahene
     ### Executive Overview
 
     This dashboard examines how electricity infrastructure converts
